@@ -8,14 +8,14 @@ cards, and labels anchored to the speaker's gestures.
 Built and refined on a run of finance-education shorts. A 3-minute raw take typically
 lands at 45–60 seconds finished.
 ## Where to start
-[[Getting Started]] — install, dependencies, first run
-[[Pipeline]] — the eleven stages, with commands
-[[Lessons Learned]] — the rules that matter most, and why
-[[Scripts Reference]] — what each CLI tool does
-[[Graphics and Branding]] — cards, gesture labels, palette
-[[Thumbnails]] — cover images, and the TikTok caveat
-[[Filming Guide]] — how to shoot so the edit is easier
-[[Compliance Notes]] — for regulated content
+* [[Getting Started]] — install, dependencies, first run
+* [[Pipeline]] — the eleven stages, with commands
+* [[Lessons Learned]] — the rules that matter most, and why
+* [[Scripts Reference]] — what each CLI tool does
+* [[Graphics and Branding]] — cards, gesture labels, palette
+* [[Thumbnails]] — cover images, and the TikTok caveat
+* [[Filming Guide]] — how to shoot so the edit is easier
+* [[Compliance Notes]] — for regulated content
 ## What it produces
 For each input video:
 an edited .mp4, 1080x1920, mastered to about -14 LUFS
